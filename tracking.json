@@ -115,7 +115,7 @@
     },
     {
       "id": "b19",
-      "label": "🛒 購買冰雪童話材料包",
+      "label": "🛒 購買冰雪童話聖誕樹材料包",
       "position": "after_step_1",
       "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
     },
@@ -232,6 +232,12 @@
       "label": "🛒 線上商店 flowers.fenny-studio.com",
       "position": "footer",
       "url": "https://flowers.fenny-studio.com/"
+    },
+    {
+      "id": "b39",
+      "label": "🛒 購買冰雪童話聖誕樹材料包",
+      "position": "after_step_2",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
     }
   ],
   "entry_links": {

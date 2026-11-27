@@ -1,6 +1,6 @@
 冰雪童話聖誕樹 DIY 免費教學網頁｜芬妮手作
 
-由免膠聖誕花環教學頁複製改版（2026-11-27）。GA4 沿用芬妮那組：`snowtree_view`、`snowtree_click_bNN`、`snowtree_seen_bNN`；38 個按鈕以 `tracking.json` 為準。
+由免膠聖誕花環教學頁複製改版（2026-11-27）。GA4 沿用芬妮那組：`snowtree_view`、`snowtree_click_bNN`、`snowtree_seen_bNN`；39 個按鈕以 `tracking.json` 為準。
 連結只從自動私訊出去（ManyChat 的 IG／FB、Threads），`utm_source` 由 my-skills `fenny_shared/tutorial_links.py` 自動加。
 上線前執行 `node --test tests/tracking.test.js`。QA 用 `?fenny_qa=1&qa_run=<8位以內英數>`。
 
