@@ -1,0 +1,242 @@
+{
+  "version": "20261127",
+  "measurement_id": "G-FEYLE5FWZZ",
+  "event_prefix": "snowtree_",
+  "page_url": "https://fennystudio.github.io/fenny-snowtree-tutorial/",
+  "collection_started": "2026-11-27",
+  "buttons": [
+    {
+      "id": "b01",
+      "label": "冰雪童話",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
+    },
+    {
+      "id": "b02",
+      "label": "免膠花環",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/glue-free-colorful-christmas-wreath-diy-kit/"
+    },
+    {
+      "id": "b03",
+      "label": "迷你雪人",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/mini-christmas-snowman-diy-kit/"
+    },
+    {
+      "id": "b04",
+      "label": "小麋鹿",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/mini-christmas-reindeer-diy-kit/"
+    },
+    {
+      "id": "b05",
+      "label": "蓬蓬老公公",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-pompom-santa-diy-kit/"
+    },
+    {
+      "id": "b06",
+      "label": "圍巾小熊",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-scarf-bear-diy-kit/"
+    },
+    {
+      "id": "b07",
+      "label": "熊熊聖誕樹",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/bear-guardian-christmas-tree-diy-kit/"
+    },
+    {
+      "id": "b08",
+      "label": "聖誕好運鈴",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-lucky-bell-diy-kit/"
+    },
+    {
+      "id": "b09",
+      "label": "繽紛聖誕樹",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-tree-diy/"
+    },
+    {
+      "id": "b10",
+      "label": "聖誕花環",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-wreath-diy/"
+    },
+    {
+      "id": "b11",
+      "label": "Q萌花環",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/q-christmas-wreath/"
+    },
+    {
+      "id": "b12",
+      "label": "聖誕雪花",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/snowflake-diy/"
+    },
+    {
+      "id": "b13",
+      "label": "老公公掛飾",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/santa-diy/"
+    },
+    {
+      "id": "b14",
+      "label": "老公公花環",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/santa-claus-christmas-wreath-diy-kit/"
+    },
+    {
+      "id": "b15",
+      "label": "彩虹大樹",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product/rainbow-dream-65cm-pipe-cleaner-christmas-tree/"
+    },
+    {
+      "id": "b16",
+      "label": "🎄 看全部",
+      "position": "top_series",
+      "url": "https://flowers.fenny-studio.com/product-category/christmas/"
+    },
+    {
+      "id": "b17",
+      "label": "🛒 購買冰雪童話材料包",
+      "position": "hero",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
+    },
+    {
+      "id": "b18",
+      "label": "🛒 這裡可以購買材料包",
+      "position": "after_materials",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
+    },
+    {
+      "id": "b19",
+      "label": "🛒 購買冰雪童話材料包",
+      "position": "after_step_1",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
+    },
+    {
+      "id": "b20",
+      "label": "冰雪童話雪絨樹",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/ice-fairy-snow-tree-bell-diy-kit/"
+    },
+    {
+      "id": "b21",
+      "label": "免膠繽紛聖誕花環",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/glue-free-colorful-christmas-wreath-diy-kit/"
+    },
+    {
+      "id": "b22",
+      "label": "迷你聖誕雪人",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/mini-christmas-snowman-diy-kit/"
+    },
+    {
+      "id": "b23",
+      "label": "迷你聖誕小麋鹿",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/mini-christmas-reindeer-diy-kit/"
+    },
+    {
+      "id": "b24",
+      "label": "聖誕蓬蓬老公公",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-pompom-santa-diy-kit/"
+    },
+    {
+      "id": "b25",
+      "label": "聖誕圍巾小熊",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-scarf-bear-diy-kit/"
+    },
+    {
+      "id": "b26",
+      "label": "熊熊守護聖誕樹",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/bear-guardian-christmas-tree-diy-kit/"
+    },
+    {
+      "id": "b27",
+      "label": "聖誕好運鈴",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-lucky-bell-diy-kit/"
+    },
+    {
+      "id": "b28",
+      "label": "繽紛聖誕樹",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-tree-diy/"
+    },
+    {
+      "id": "b29",
+      "label": "聖誕花環",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/christmas-wreath-diy/"
+    },
+    {
+      "id": "b30",
+      "label": "Q萌花環",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/q-christmas-wreath/"
+    },
+    {
+      "id": "b31",
+      "label": "聖誕雪花掛飾",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/snowflake-diy/"
+    },
+    {
+      "id": "b32",
+      "label": "聖誕老公公掛飾",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/santa-diy/"
+    },
+    {
+      "id": "b33",
+      "label": "聖誕老公公花環",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/santa-claus-christmas-wreath-diy-kit/"
+    },
+    {
+      "id": "b34",
+      "label": "彩虹夢境大型樹",
+      "position": "bottom_series",
+      "url": "https://flowers.fenny-studio.com/product/rainbow-dream-65cm-pipe-cleaner-christmas-tree/"
+    },
+    {
+      "id": "b35",
+      "label": "🎄 逛全部聖誕系列材料包 ›",
+      "position": "bottom_all",
+      "url": "https://flowers.fenny-studio.com/product-category/christmas/"
+    },
+    {
+      "id": "b36",
+      "label": "📷 Instagram @fenny.studio",
+      "position": "footer",
+      "url": "https://www.instagram.com/fenny.studio/"
+    },
+    {
+      "id": "b37",
+      "label": "💬 LINE 加好友",
+      "position": "footer",
+      "url": "https://lin.ee/117MDRD"
+    },
+    {
+      "id": "b38",
+      "label": "🛒 線上商店 flowers.fenny-studio.com",
+      "position": "footer",
+      "url": "https://flowers.fenny-studio.com/"
+    }
+  ],
+  "entry_links": {
+    "ig_dm": "https://fennystudio.github.io/fenny-snowtree-tutorial/?utm_source=ig&utm_medium=dm",
+    "fb_dm": "https://fennystudio.github.io/fenny-snowtree-tutorial/?utm_source=fb&utm_medium=dm",
+    "threads_dm": "https://fennystudio.github.io/fenny-snowtree-tutorial/?utm_source=threads&utm_medium=dm"
+  }
+}
